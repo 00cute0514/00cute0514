@@ -14,7 +14,6 @@
 | **[PicView](https://malsastudio.kro.kr/windows/picview/)** | Instant-load photo & video viewer for Windows | [Releases](https://github.com/00cute0514/picview-releases/releases/latest) |
 | **[PicCut](https://malsastudio.kro.kr/windows/piccut/)** | Dual-mode (Easy / Pro) video editor with timeline, captions & audio | [Releases](https://github.com/00cute0514/piccut-releases/releases/latest) |
 | **[PicRecord](https://malsastudio.kro.kr/windows/picrecord/)** | Lightweight screen recorder with replay buffer & PicCut handoff | [Releases](https://github.com/00cute0514/picrecord-releases/releases/latest) |
-| **[PicTube](https://github.com/00cute0514/pictube)** | Minimal Windows YouTube video/audio downloader (`yt-dlp` + `FFmpeg`) | [Source](https://github.com/00cute0514/pictube) |
 
 ### Mobile Apps
 
