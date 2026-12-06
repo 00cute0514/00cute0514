@@ -18,12 +18,11 @@
 
 ### Mobile Apps
 
-- **24 Android utilities** across design, video, productivity, and daily life — published on Google Play under **Malsa Studio**.
-- Full catalog: [malsastudio.kro.kr/apps](https://malsastudio.kro.kr/apps/)
+- Android utilities published on Google Play under **Malsa Studio** — full catalog at [malsastudio.kro.kr/apps](https://malsastudio.kro.kr/apps/).
 
 ### Open Source
 
-- Open-source developer tools, coding-agent guardrails, and visual QA utilities are published at **[github.com/malsa-dev](https://github.com/malsa-dev)**.
+- Open-source developer tools and utilities are published at **[github.com/malsa-dev](https://github.com/malsa-dev)**.
 
 ---
 
